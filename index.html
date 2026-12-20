@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yacine Phone – Accessoires & réparation de téléphones à Azrou</title>
+<meta name="description" content="Yacine Phone, votre boutique à Azrou : accessoires pour téléphones, coques, caméras, supports et réparation de smartphones. Your phone, your priority.">
+<meta property="og:title" content="Yacine Phone – Azrou">
+<meta property="og:description" content="Accessoires et réparation de téléphones à Azrou. Your phone, your priority.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📱%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0d0d0f;--panel:#17171a;--line:#2a2a2f;--red:#e3252c;--white:#f5f5f2;--muted:#a0a0a6;
+--display:'Anton',Impact,sans-serif;--sans:'Manrope',system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--black);color:var(--white);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(13,13,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.5rem;letter-spacing:.03em;text-decoration:none;text-transform:uppercase}
+.logo b{background:var(--red);color:#fff;padding:2px 9px;border-radius:4px;font-weight:400}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--white)}
+@media(max-width:640px){nav a.hs{display:none}}
+.btn{display:inline-block;padding:13px 26px;border-radius:6px;text-decoration:none;font-weight:700;border:2px solid var(--red);cursor:pointer;font-family:inherit;font-size:1rem;transition:background .2s,transform .1s}
+.btn.p{background:var(--red);color:#fff}.btn.p:hover{background:#f03a41}
+.btn.g{color:var(--white);border-color:var(--line)}.btn.g:hover{border-color:var(--white)}
+.btn.s{padding:9px 18px;font-size:.9rem}
+
+.hero{padding:96px 0 90px;position:relative;overflow:hidden;background:radial-gradient(900px 420px at 85% 0%,rgba(227,37,44,.28),transparent 70%)}
+.hero h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(3.4rem,11vw,8.2rem);line-height:.95;letter-spacing:.005em}
+.hero h1 span{color:var(--red)}
+.hero p{margin-top:24px;max-width:32em;color:#cfcfd4;font-size:1.15rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.strip{border-block:1px solid var(--line);background:var(--panel);overflow:hidden}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 34px;padding-block:18px;font-family:var(--display);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-size:1.05rem}
+.strip i{color:var(--red);font-style:normal}
+
+section{padding:84px 0}
+h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;margin-bottom:12px}
+h2::after{content:"";display:block;width:56px;height:5px;background:var(--red);margin-top:14px}
+.intro{max-width:34em;color:var(--muted);margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--red);transform:translateY(-3px)}
+.card .n{font-family:var(--display);color:var(--red);font-size:1.1rem;letter-spacing:.08em}
+.card h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.5rem;margin:6px 0}
+.card p{color:var(--muted);font-size:.97rem}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:34px}
+.pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}
+
+.repair{background:var(--panel);border-block:1px solid var(--line)}
+form{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:680px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:.9rem;margin-bottom:6px;color:var(--muted)}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:6px;border:1.5px solid var(--line);font:inherit;background:var(--black);color:var(--white)}
+textarea{min-height:100px;resize:vertical}
+@media(max-width:620px){form{grid-template-columns:1fr}}
+#hint{color:var(--muted);font-size:.9rem;margin-top:10px}
+
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;margin-top:36px}
+.info h3{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--red);font-size:1.15rem;letter-spacing:.05em;margin-bottom:4px}
+footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.88rem;padding:26px 24px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:20;background:#25d366;color:#07240f;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><b>YP</b>Yacine Phone</a>
+  <nav aria-label="Navigation"><a class="hs" href="#services">Services</a><a class="hs" href="#reparation">Réparation</a><a class="hs" href="#contact">Contact</a><a class="btn p s wa" href="#" target="_blank" rel="noopener">WhatsApp</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <h1>Your phone,<br><span>your priority.</span></h1>
+  <p>Votre boutique spécialisée en accessoires et réparation de téléphones à Azrou. Du produit qu'il vous faut, au conseil qui va avec.</p>
+  <div class="cta"><a class="btn p wa" href="#" target="_blank" rel="noopener">Nous écrire sur WhatsApp</a><a class="btn g" href="#reparation">Demander une réparation</a></div>
+</div></div>
+<div class="strip"><div class="wrap"><span>Accessoires <i>/</i></span><span>Réparation <i>/</i></span><span>Coques <i>/</i></span><span>Caméras <i>/</i></span><span>Azrou, Maroc</span></div></div>
+
+<section id="services"><div class="wrap">
+  <h2>Nos services</h2>
+  <p class="intro">Tout ce qu'il faut pour votre téléphone, au même endroit.</p>
+  <div class="grid">
+    <div class="card"><div class="n">01</div><h3>Réparation</h3><p>Votre smartphone a un souci ? Décrivez-nous la panne, on vous répond rapidement.</p></div>
+    <div class="card"><div class="n">02</div><h3>Accessoires</h3><p>Chargeurs, câbles, écouteurs, packs et accessoires pour votre téléphone.</p></div>
+    <div class="card"><div class="n">03</div><h3>Coques</h3><p>Des coques pour protéger votre téléphone avec du style.</p></div>
+    <div class="card"><div class="n">04</div><h3>Supports</h3><p>Supports de téléphone, y compris pour moto, pour garder votre écran en vue.</p></div>
+    <div class="card"><div class="n">05</div><h3>Caméras</h3><p>Caméras connectées de surveillance pour la maison et le commerce.</p></div>
+    <div class="card"><div class="n">06</div><h3>Idées cadeaux</h3><p>Packs et produits à offrir, à retrouver en boutique et sur notre Instagram.</p></div>
+  </div>
+  <div class="pics" id="pics"></div>
+</div></section>
+
+<section class="repair" id="reparation"><div class="wrap">
+  <h2>Demander une réparation</h2>
+  <p class="intro">Dites-nous votre modèle et la panne : votre demande part directement sur WhatsApp.</p>
+  <form id="f">
+    <div><label for="nom">Votre nom</label><input id="nom" required></div>
+    <div><label for="type">Votre demande</label>
+      <select id="type"><option>Réparation</option><option>Accessoire / coque</option><option>Caméra / support</option><option>Autre</option></select></div>
+    <div class="full"><label for="mod">Modèle du téléphone ou produit</label><input id="mod" placeholder="ex : iPhone 13, Samsung A54…"></div>
+    <div class="full"><label for="msg">Quel est le problème ou ce que vous cherchez ?</label><textarea id="msg"></textarea></div>
+    <div class="full"><button class="btn p" type="submit">Envoyer sur WhatsApp</button><p id="hint" hidden>Message copié. Collez-le dans la conversation WhatsApp qui vient de s'ouvrir.</p></div>
+  </form>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Nous trouver</h2>
+  <div class="info">
+    <div><h3>Boutique</h3><p>Azrou, Maroc</p><a id="map" href="#" target="_blank" rel="noopener">Voir sur Google Maps</a></div>
+    <div id="bHours" hidden><h3>Horaires</h3><p id="hours"></p></div>
+    <div><h3>WhatsApp</h3><a class="wa" href="#" target="_blank" rel="noopener">Écrire maintenant</a></div>
+    <div><h3>Instagram</h3><a href="https://www.instagram.com/yacine.phone.23/" target="_blank" rel="noopener">@yacine.phone.23</a></div>
+  </div>
+</div></section>
+</main>
+<footer>© <span id="yr"></span> Yacine Phone, Azrou. Your phone, your priority.</footer>
+<a class="fab wa" href="#" target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp">WhatsApp</a>
+
+<script>
+/* ====== À MODIFIER ====== */
+const CONFIG = {
+  whatsappLink: "https://wa.me/message/2RESBM26IAIEN1", // lien WhatsApp de la boutique (bio Instagram)
+  whatsappNumber: "",  // ex: "212612345678" : permet d'envoyer le message déjà rempli (recommandé)
+  hours: "",           // ex: "Tous les jours, 10h – 21h"
+  mapQuery: "Yacine Phone Azrou",
+  photos: []           // ex: ["img/1.jpg","img/2.jpg"]
+};
+/* ======================== */
+const $=id=>document.getElementById(id);
+$('yr').textContent=new Date().getFullYear();
+const base=CONFIG.whatsappNumber?'https://wa.me/'+CONFIG.whatsappNumber.replace(/\D/g,''):CONFIG.whatsappLink;
+document.querySelectorAll('.wa').forEach(a=>a.href=base);
+$('map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(CONFIG.mapQuery);
+if(CONFIG.hours){$('bHours').hidden=false;$('hours').textContent=CONFIG.hours}
+const pics=$('pics');
+if(CONFIG.photos.length){CONFIG.photos.forEach((s,i)=>{const im=document.createElement('img');im.src=s;im.alt='Produit Yacine Phone '+(i+1);im.loading='lazy';pics.appendChild(im)})}else pics.hidden=true;
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const text=['Bonjour Yacine Phone,','Nom : '+v('nom'),'Demande : '+$('type').value,v('mod')&&'Modèle : '+v('mod'),v('msg')&&'Détails : '+v('msg')].filter(Boolean).join('\n');
+  if(CONFIG.whatsappNumber){window.open(base+'?text='+encodeURIComponent(text),'_blank','noopener')}
+  else{
+    (navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>{$('hint').hidden=false}).catch(()=>{$('hint').textContent='Copiez votre message puis envoyez-le sur WhatsApp.';$('hint').hidden=false});
+    window.open(base,'_blank','noopener');
+  }
+});
+</script>
+</body>
+</html>
